@@ -1,0 +1,10 @@
+huggingface_hub
+sentence-transformers
+faiss-cpu
+python-dotenv
+torch
+transformers
+langchain
+langchain-community
+Pillow
+langchain-huggingface
